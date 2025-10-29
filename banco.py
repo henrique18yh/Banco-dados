@@ -1,7 +1,7 @@
 import sqlite3
 
 # Conexão com o banco
-conn = sqlite3.connect("Escola.db")
+conn = sqlite3.connect("Hospital.db")
 cursor = conn.cursor()
 
 cursor.execute("""
@@ -64,4 +64,5 @@ cursor.execute("INSERT INTO Matrículas (titulo,Disciplina) VALUES (?,?)", ('Pro
 # cursor.execute("DELETE FROM ... WHERE id = ?", (...,))
 
 conn.commit()
+
 conn.close()
